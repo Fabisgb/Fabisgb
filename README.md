@@ -63,6 +63,6 @@ Apaixonada por tecnologia desde a era do DOS, uno uma base sólida em **Suporte 
 
 <div align="center">
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Fabisgb&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117)
+[![GitHub Streak](https://streak-stats.demolab.com?user=Fabisgb&theme=tokyonight&hide_border=true&background=0D1117&locale=pt_BR)](https://git.io/streak-stats)
 
 </div>
